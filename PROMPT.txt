@@ -1,0 +1,1 @@
+Create a neon arcade brick-breaker game as a single self-contained web page: a glowing paddle and ball, rows of destructible neon bricks, score and lives, levels that clear into faster rounds, particle bursts when bricks break, and click-or-tap to start and to restart after game over.
