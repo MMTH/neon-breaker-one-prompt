@@ -149,3 +149,11 @@ produced by executing the game's real script in Node
 no mock-ups. Logic smoke tests (manual start + demo auto-play,
 3,600 frames each) ran without errors; the inline script passes
 `node --check`; `game.ts` and `main.ts` pass `tsc --strict`.
+
+## Live badges
+
+![make.fun bounty](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800.svg)
+![live rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/MMTH/neon-breaker-one-prompt/rank.svg)
+![live reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/MMTH/neon-breaker-one-prompt/reward.svg)
+
+Competition: [The agent builds a game from one prompt](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800)
